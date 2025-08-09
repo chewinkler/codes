@@ -1,0 +1,70 @@
+* , *::before, *::after{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* import font */
+
+@font-face {
+    font-family: "outfit";
+    src: url("./fonts/Outfit-VariableFont_wght.ttf");
+}
+
+/* custom properties */
+:root {
+    --white :hsl(0, 0%, 100%);
+    --slate300: hsl(212, 45%, 89%);
+    --slate500: hsl(266, 15%, 48%);
+    --slate900: hsl(250, 45%, 22%);
+    --text-base: 15px;
+    --font-regular: 400;
+    --font-bold: 700;
+
+}
+
+body {
+     font-size: var(--text-base);
+     font-family: 'outfit' , sans-serif;
+     font-weight: var(--font-regular);
+}
+
+main{
+    width: 100%;
+    min-height: 100vh;
+    background-color: var(--slate300);
+
+    /* position section in the center */
+
+    display: flex;
+   align-items: center;
+}  justify-content: center;
+   
+
+section{
+    width: 250px;
+    background-color: var(--white);
+    padding: 0.8rem;
+    border-radius: 1rem;
+    text-align: center;
+    box-shadow: 5px 5px 5px black;
+    /* box-shadow: 0  0.7rem 1.8rem 0 var(--slate300) ; */
+}
+
+section > img {
+    width: 100%;
+    border-radius: 0.5rem;
+}
+
+section > h1 {
+    font-size: 1.2rem;
+    color: var(--slate900);
+    padding: 0.8rem;
+    font-weight: var(--font-bold);
+}
+
+section > p {
+    color: var(--slate500);
+    padding: 0.5rem;
+
+}
